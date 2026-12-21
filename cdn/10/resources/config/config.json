@@ -1064,13 +1064,51 @@
       "order": [
         "0"
       ]
+    },
+    "layout_33": {
+      "type": "FIXED",
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "widgetId": "widget_46",
+          "bbox": {
+            "left": "0.0%",
+            "right": "0.0%",
+            "top": "0.0%",
+            "bottom": "0.0%",
+            "width": "100.0%",
+            "height": "100.0%"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": true,
+              "top": true,
+              "bottom": false
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        }
+      },
+      "order": [
+        "0"
+      ]
+    },
+    "layout_34": {
+      "type": "FIXED",
+      "content": {}
+    },
+    "layout_35": {
+      "type": "FIXED",
+      "content": {}
     }
   },
   "exbVersion": "1.21.0",
   "mainSizeMode": "LARGE",
   "theme": "themes/master/",
   "forBuilderAttributes": {
-    "lockLayout": true,
+    "lockLayout": false,
     "viewPortSize": {
       "MEDIUM": {
         "width": 834,
@@ -1131,6 +1169,7 @@
       "version": "1.21.0",
       "config": {
         "text": "<h5>Design Tools</h5>",
+        "placeholder": "<h5>Double click to edit text</h5>",
         "style": {
           "verticalAlign": "start",
           "wrap": true,
@@ -1484,7 +1523,10 @@
       "label": "Fiber Tools",
       "config": {
         "snapPixels": 12,
-        "connectTolerance": 0.5
+        "connectTolerance": 0.5,
+        "tools": [
+          "trace"
+        ]
       },
       "id": "widget_42",
       "useMapWidgetIds": [
@@ -1583,6 +1625,23 @@
         "styleConfig": {}
       },
       "id": "widget_45"
+    },
+    "widget_46": {
+      "uri": "widgets/fiber-tools/",
+      "version": "1.21.0",
+      "label": "Fiber Tools 2",
+      "config": {
+        "snapPixels": 12,
+        "connectTolerance": 0.5,
+        "tools": [
+          "frames",
+          "pdf"
+        ]
+      },
+      "id": "widget_46",
+      "useMapWidgetIds": [
+        "widget_7"
+      ]
     }
   },
   "widgetsManifest": {},
@@ -1594,7 +1653,7 @@
         "MEDIUM": "layout_19",
         "SMALL": "layout_30"
       },
-      "label": "Trace"
+      "label": "Tools"
     },
     "view_2": {
       "id": "view_2",
@@ -1613,6 +1672,15 @@
         "SMALL": "layout_32"
       },
       "label": "Add Data"
+    },
+    "view_4": {
+      "id": "view_4",
+      "label": "Print",
+      "layout": {
+        "LARGE": "layout_33",
+        "MEDIUM": "layout_34",
+        "SMALL": "layout_35"
+      }
     }
   },
   "sections": {
@@ -1621,7 +1689,8 @@
       "views": [
         "view_1",
         "view_2",
-        "view_3"
+        "view_3",
+        "view_4"
       ],
       "arrowsNav": {
         "visible": false,
@@ -1652,18 +1721,11 @@
       }
     }
   },
-  "publishTimestamp": 1797614643642,
+  "publishTimestamp": 1761631349863,
   "attributes": {
-    "portalUrl": "https://justrightenginee.maps.arcgis.com",
-    "isWebTier": false,
-    "clientId": "JGiJear5sY05v1KM",
-    "express": false,
-    "title": "Fiber Trace",
-    "description": "",
-    "type": "Web Experience",
-    "thumbnail": null
+    "portalUrl": "https://justrightenginee.maps.arcgis.com"
   },
-  "timestamp": 1797614640596,
+  "timestamp": 1797879707103,
   "sharedThemeVariables": null,
   "mainLocale": "en",
   "dataSources": {
@@ -1673,19 +1735,6 @@
       "sourceLabel": "Schema_CAD",
       "itemId": "d38ad330b1ca437d9983f8f082b092fb",
       "portalUrl": "https://justrightenginee.maps.arcgis.com"
-    }
-  },
-  "historyLabels": {
-    "views": {
-      "view_1": [
-        "View"
-      ],
-      "view_2": [
-        "View 2"
-      ],
-      "view_3": [
-        "View 3"
-      ]
     }
   }
 }
