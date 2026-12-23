@@ -1169,6 +1169,7 @@
       "version": "1.21.0",
       "config": {
         "text": "<h5>Design Tools</h5>",
+        "placeholder": "<h5>Double click to edit text</h5>",
         "style": {
           "verticalAlign": "start",
           "wrap": true,
@@ -1524,7 +1525,9 @@
         "snapPixels": 12,
         "connectTolerance": 0.5,
         "tools": [
-          "trace"
+          "trace",
+          "merge",
+          "split"
         ]
       },
       "id": "widget_42",
@@ -1720,18 +1723,11 @@
       }
     }
   },
-  "publishTimestamp": 1797881677463,
+  "publishTimestamp": 1761631349863,
   "attributes": {
-    "portalUrl": "https://justrightenginee.maps.arcgis.com",
-    "isWebTier": false,
-    "clientId": "JGiJear5sY05v1KM",
-    "express": false,
-    "title": "Fiber Trace",
-    "description": "",
-    "type": "Web Experience",
-    "thumbnail": null
+    "portalUrl": "https://justrightenginee.maps.arcgis.com"
   },
-  "timestamp": 1797881670678,
+  "timestamp": 1798043642366,
   "sharedThemeVariables": null,
   "mainLocale": "en",
   "dataSources": {
@@ -1741,20 +1737,6 @@
       "sourceLabel": "Schema_CAD",
       "itemId": "d38ad330b1ca437d9983f8f082b092fb",
       "portalUrl": "https://justrightenginee.maps.arcgis.com"
-    }
-  },
-  "historyLabels": {
-    "views": {
-      "view_1": [
-        "View",
-        "Trace"
-      ],
-      "view_2": [
-        "View 2"
-      ],
-      "view_3": [
-        "View 3"
-      ]
     }
   }
 }
